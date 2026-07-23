@@ -31,8 +31,6 @@ public class ModItems {
 					.build()), "fried_worm"
 	);
 
-	public static final LazyResource<Item> GLOW_WORM_SILK = PLATFORM.registerItem("glow_worm_silk");
-
 	public static final LazyResource<SpawnEggItem> EARTHWORM_SPAWN_EGG = PLATFORM.registerSpawnEgg(
 			ModEntities.EARTHWORM,
 			"#af437c",
@@ -40,20 +38,11 @@ public class ModItems {
 			"earthworm_spawn_egg"
 	);
 
-	public static final LazyResource<SpawnEggItem> GLOW_WORM_SPAWN_EGG = PLATFORM.registerSpawnEgg(
-			ModEntities.GLOW_WORM,
-			"#9df4af",
-			"#1fcdc5",
-			"glow_worm_spawn_egg"
-	);
-
 	public static void initialize() {
 		CompostingChances.register(EARTHWORM, 1.0f);
 
 		VanillaTabModifications.addItemTo(EARTHWORM, VanillaTab.FOOD_AND_DRINKS);
 		VanillaTabModifications.addItemTo(FRIED_WORM, VanillaTab.FOOD_AND_DRINKS);
-		VanillaTabModifications.addItemTo(GLOW_WORM_SILK, VanillaTab.INGREDIENTS);
 		VanillaTabModifications.addItemTo(EARTHWORM_SPAWN_EGG, VanillaTab.SPAWN_EGGS);
-		VanillaTabModifications.addItemTo(GLOW_WORM_SPAWN_EGG, VanillaTab.SPAWN_EGGS);
 	}
 }
