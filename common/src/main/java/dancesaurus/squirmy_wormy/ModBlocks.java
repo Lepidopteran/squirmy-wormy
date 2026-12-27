@@ -12,4 +12,7 @@ public class ModBlocks {
 	private static boolean always(BlockState state, BlockGetter level, BlockPos pos) {
 		return true;
 	}
+
+	public static void registerFlammableBlocks() {
+	}
 }
