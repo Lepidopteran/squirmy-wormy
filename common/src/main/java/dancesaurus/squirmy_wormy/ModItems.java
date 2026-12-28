@@ -38,6 +38,8 @@ public class ModItems {
 			"earthworm_spawn_egg"
 	);
 
+
+
 	public static void initialize() {
 		CompostingChances.register(EARTHWORM, 1.0f);
 

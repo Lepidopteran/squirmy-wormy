@@ -1,0 +1,6 @@
+{
+  "parent": "squirmy_wormy:block/can_of_worms",
+  "textures": {
+    "layer0": "squirmy_wormy:block/can_of_worms"
+  }
+}
