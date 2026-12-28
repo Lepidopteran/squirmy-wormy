@@ -1,5 +1,6 @@
 package dancesaurus.squirmy_wormy;
 
+import dancesaurus.squirmy_wormy.block.CanOfWormsBlock;
 import dancesaurus.squirmy_wormy.platform.LazyResource;
 import dancesaurus.squirmy_wormy.platform.Services;
 import dancesaurus.squirmy_wormy.platform.VanillaTab;
@@ -13,9 +14,8 @@ import net.minecraft.world.level.block.state.BlockState;
 
 public class ModBlocks {
 	public static final LazyResource <Block> CAN_OF_WORMS = Services.PLATFORM.registerBlockWithItem(
-			() -> new Block(BlockBehaviour.Properties.copy(
-					Blocks.STONE
-			).noOcclusion()), "can_of_worms"
+			() -> new CanOfWormsBlock(BlockBehaviour.Properties.copy(Blocks.STONE).noOcclusion()),
+			"can_of_worms"
 	);
 
 	public static void initialize() {
